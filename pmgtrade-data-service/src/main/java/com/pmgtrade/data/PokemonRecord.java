@@ -3,13 +3,13 @@ package com.pmgtrade.data;
 public record PokemonRecord(
     String id,
     int number,
-    PokemonType primaryType,
-    PokemonType secondaryType,
+    String primaryType,
+    String secondaryType,
     String name,
     String regularSprite,
-    String shinySprite
-) {}
-
-public record PokemonType(
-    String id
+    String shinySprite,
+    boolean isTradeable,
+    boolean isReleased,
+    String region,
+    String category
 ) {}

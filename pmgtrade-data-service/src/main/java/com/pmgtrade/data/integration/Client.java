@@ -1,7 +1,12 @@
 package com.pmgtrade.data.integration;
 
+import java.util.List;
+
+import com.pmgtrade.data.EventRecord;
+import com.pmgtrade.data.PokemonRecord;
+
 public interface Client {
     
-    String getPokemonData();
-    String getEventData();
+    List<PokemonRecord> getPokemonData();
+    List<EventRecord> getEventData();
 }

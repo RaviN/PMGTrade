@@ -8,5 +8,7 @@ public record LilyDexPokemonDto(
     LilyDexPokemonTypeDto primaryType,
     LilyDexPokemonTypeDto secondaryType,
     Map<String, String> names,
-    LilyDexPixelSpritesDto pixelSprites
+    LilyDexPixelSpritesDto pixelSprites,
+    boolean released,
+    String pokemonClass
 ) {}
