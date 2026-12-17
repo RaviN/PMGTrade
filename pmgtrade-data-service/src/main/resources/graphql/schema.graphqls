@@ -1,0 +1,9 @@
+type Query {
+    pokemonById(id: ID!): Pokemon
+    pokemonByRegion(region: String!): [Pokemon!]!
+    pokemonByType(type: String!): [Pokemon!]!
+    pokemonByReleased(released: Boolean!): [Pokemon!]!
+    pokemonByIsTradeable(isTradeable: Boolean!): [Pokemon!]!
+    pokemonByClass(pokemonClass: String!): [Pokemon!]!
+    pokemonByDualType(primaryType: String!, secondaryType: String!): [Pokemon!]!
+}

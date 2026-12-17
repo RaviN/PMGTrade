@@ -67,10 +67,11 @@ public class LilyDexClient implements Client {
         // Conversion logic from LilyDexEventDto to EventRecord
         return new EventRecord(
             lilyDexEventDto.id(),
-            lilyDexEventDto.name(),
             lilyDexEventDto.description(),
             lilyDexEventDto.startDate(),
-            lilyDexEventDto.endDate()
+            lilyDexEventDto.endDate(),
+            lilyDexEventDto.title(),
+            lilyDexEventDto.imageUrl()
         );
     }
 
@@ -128,4 +129,5 @@ public class LilyDexClient implements Client {
         }
         return pokemonClass.replace("POKEMON_CLASS_", "").toLowerCase();
     }
+
 }  

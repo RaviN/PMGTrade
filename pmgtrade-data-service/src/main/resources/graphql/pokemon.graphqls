@@ -1,0 +1,14 @@
+type Pokemon {
+    id: ID!
+    number: Int!
+    primaryType: String!
+    secondaryType: String
+    name: String!
+    regularSprite: String
+    shinySprite: String
+    released: Boolean!
+    pokemonClass: String
+    region: String!
+    updatedAt: String!
+    isTradeable: Boolean!
+}

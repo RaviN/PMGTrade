@@ -1,9 +1,11 @@
 package com.pmgtrade.data;
 
+
 public record EventRecord(
     String id,
-    String name,
-    String description,
+    String eventType,
     String startDate,
-    String endDate
+    String endDate,
+    String title,
+    String imageUrl
 ) {}
